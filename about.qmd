@@ -1,0 +1,17 @@
+---
+title: "关于我"
+---
+
+# 关于我
+
+我是 lilei，现在正在学习 Quarto、Git 和 GitHub Pages。
+
+## 本课程学习内容
+
+- Quarto 文档与网站
+- GitHub 协作
+- 文学化编程
+
+## 联系方式
+
+- GitHub: https://github.com/1613208672lilei-dotcom
