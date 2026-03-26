@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "首页",
+    "section": "",
+    "text": "大家好，我是 lilei。\n\n\n\n学号：2025317120097\n姓名：lilei\n专业：你的专业\n兴趣：数据分析、生物信息\n\n\n\n\n\nPython\nR语言\nLinux"
+  },
+  {
+    "objectID": "index.html#基本信息",
+    "href": "index.html#基本信息",
+    "title": "首页",
+    "section": "",
+    "text": "学号：2025317120097\n姓名：lilei\n专业：你的专业\n兴趣：数据分析、生物信息"
+  },
+  {
+    "objectID": "index.html#技能",
+    "href": "index.html#技能",
+    "title": "首页",
+    "section": "",
+    "text": "Python\nR语言\nLinux"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "我是 lilei，现在正在学习 Quarto、Git 和 GitHub Pages。\n\n\n\nQuarto 文档与网站\nGitHub 协作\n文学化编程\n\n\n\n\n\nGitHub: https://github.com/1613208672lilei-dotcom"
+  },
+  {
+    "objectID": "about.html#本课程学习内容",
+    "href": "about.html#本课程学习内容",
+    "title": "关于我",
+    "section": "",
+    "text": "Quarto 文档与网站\nGitHub 协作\n文学化编程"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "",
+    "text": "GitHub: https://github.com/1613208672lilei-dotcom"
+  }
+]
